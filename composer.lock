@@ -5002,16 +5002,16 @@
         },
         {
             "name": "spatie/laravel-activitylog",
-            "version": "5.1.6",
+            "version": "5.1.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/laravel-activitylog.git",
-                "reference": "9621997a5b1914c0b05ac4ebaf18b63cd99bb85e"
+                "reference": "03e6168036b4c39f501a3e26b94f94438f9087fc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/laravel-activitylog/zipball/9621997a5b1914c0b05ac4ebaf18b63cd99bb85e",
-                "reference": "9621997a5b1914c0b05ac4ebaf18b63cd99bb85e",
+                "url": "https://api.github.com/repos/spatie/laravel-activitylog/zipball/03e6168036b4c39f501a3e26b94f94438f9087fc",
+                "reference": "03e6168036b4c39f501a3e26b94f94438f9087fc",
                 "shasum": ""
             },
             "require": {
@@ -5079,7 +5079,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/laravel-activitylog/issues",
-                "source": "https://github.com/spatie/laravel-activitylog/tree/5.1.6"
+                "source": "https://github.com/spatie/laravel-activitylog/tree/5.1.8"
             },
             "funding": [
                 {
@@ -5091,7 +5091,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-30T14:46:44+00:00"
+            "time": "2026-12-16T11:04:33+00:00"
         },
         {
             "name": "spatie/laravel-medialibrary",
